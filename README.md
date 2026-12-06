@@ -7,7 +7,7 @@ This game is designed to help active learners and students alike learn and pract
 Camden McLeod (Developer)<br>
 Aiden Miller (Developer)<br>
 Michael Barela (Graphic Designer)<br>
-Dylan Roberts (Composer)<br>
+Anonymous (Composer)<br>
 
 ### Completion Date
 Fall 2021
